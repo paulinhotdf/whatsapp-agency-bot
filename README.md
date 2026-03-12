@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # 🎭 The Agency: AI Specialists Ready to Transform Your Workflow
 
 > **A complete AI agency at your fingertips** - From frontend wizards to Reddit community ninjas, from whimsy injectors to reality checkers. Each agent is a specialized expert with personality, processes, and proven deliverables.
@@ -760,3 +761,7 @@ Special recognition to the 50+ Redditors who requested this within the first 12 
 Made with ❤️ by the community, for the community
 
 </div>
+=======
+# whatsapp-agency-bot
+Bot de WhatsApp com agentes de IA
+>>>>>>> a48a56dfe68334f7e83ae67b52ade732b926f6f5
